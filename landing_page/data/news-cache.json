@@ -1,54 +1,54 @@
 {
-  "lastFetchedAt": "2026-12-07T19:05:53.811Z",
+  "lastFetchedAt": "2026-12-10T22:29:33.034Z",
   "itemsPerFeed": 6,
   "sources": {
     "ucl": {
       "label": "UCL Information Studies",
       "url": "https://www.ucl.ac.uk/arts-humanities/information-studies/news",
       "fetchOk": true,
-      "lastFetchedAt": "2026-12-07T19:05:53.811Z",
+      "lastFetchedAt": "2026-12-10T22:29:33.034Z",
       "items": [
         {
           "title": "CeKOR public lecture by Dr Jack Andersen, University of Copenhagen",
-          "url": "https://www.ucl.ac.uk/arts-humanities/news/cekor-public-lecture-dr-jack-andersen-university-copenhagen",
-          "date": "2026-11-18",
+          "url": "https://www.ucl.ac.uk/arts-humanities/news/2026/nov/cekor-public-lecture-dr-jack-andersen-university-copenhagen",
+          "date": "2026-11-03",
           "excerpt": "On 6th October 2026, we were delighted to have been joined by Dr Jack Andersen for the University of Copenhagen, who came to visit CeKOR and to give a public lecture.",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/IMG_7951.JPG.webp?itok=xNQDds4e"
-        },
-        {
-          "title": "Dr Andreas Vlachidis at the Thessaloniki TELL Winter School",
-          "url": "https://www.ucl.ac.uk/arts-humanities/news/dr-andreas-vlachidis-thessaloniki-tell-winter-school",
-          "date": "2026-11-04",
-          "excerpt": "Dr Andreas Vlachidis, Associate Professor at University College London's Department of Information Studies, was among the distinguished participants at the Thessaloniki Winter…",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/Thessaloniki20Winter20School20participants_0.jpg.webp?itok=u5q8Q2q2"
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-11/IMG_7951.JPG.webp?itok=uewYsWh2"
         },
         {
           "title": "UCL’s Andreas Vlachidis delivers keynote at the University of Jena",
-          "url": "https://www.ucl.ac.uk/arts-humanities/news/ucls-andreas-vlachidis-delivers-keynote-university-jena",
-          "date": "2026-11-03",
+          "url": "https://www.ucl.ac.uk/arts-humanities/news/2026/nov/ucls-andreas-vlachidis-delivers-keynote-university-jena",
+          "date": "2026-11-01",
           "excerpt": "Dr Andreas Vlachidis, Associate Professor in the UCL Department of Information Studies, gave an international keynote at the University of Jena on 27 October 2026.",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/Digital20Collections-39.jpg.webp?itok=M9K3-Rbq"
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-11/Digital%20Collections-39.jpg.webp?itok=MdOcD_IN"
         },
         {
           "title": "Faculty of Arts and Humanities welcomes students with week of induction activities",
           "url": "https://www.ucl.ac.uk/arts-humanities/ucl-faculty-arts-humanities/faculty-arts-and-humanities-welcomes-students-week-induction-activities",
           "date": "2026-10-14",
           "excerpt": "Students took part in a week of induction activities, meeting peers and staff from across the UCL Faculty of Arts and Humanities ahead of the new academic year.",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/Tea-with-dean-hero.jpg.webp?itok=2KWxxbjc"
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-10/Tea-with-dean-hero.jpg.webp?itok=qfM5MebJ"
         },
         {
           "title": "Deans past and present: shaping the UCL Faculty of Arts and Humanities",
           "url": "https://www.ucl.ac.uk/arts-humanities/news/2026/sep/deans-past-and-present-shaping-ucl-faculty-arts-and-humanities",
           "date": "2026-09-11",
           "excerpt": "To mark UCL's 2026 graduation celebrations, we spotlight two prominent figures from the Faculty of Arts and Humanities: past Dean Professor Henry Woudhuysen and present Dean…",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/A20and20H20Dean20Stella20Bruzzi20and20past20Dean2C20Henry20Woudhuysen_1.jpg.webp?itok=5tvB_6Wo"
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-09/A%20and%20H%20Dean%20Stella%20Bruzzi%20and%20past%20Dean%2C%20Henry%20Woudhuysen_1.jpg.webp?itok=PUaNijVx"
         },
         {
           "title": "2026 Widening Participation in Archives and Records Management Summer School",
           "url": "https://www.ucl.ac.uk/arts-humanities/news/2026/sep/2026-widening-participation-archives-and-records-management-summer-school",
           "date": "2026-09-03",
           "excerpt": "The 2026 Widening Participation Summer School brought prospective archivists and recordkeepers to UCL for learning and networking, breaking down barriers to entering information…",
-          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/01_masthead.jpg.webp?itok=bVIfbXjz"
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-09/01_masthead.jpg.webp?itok=A27lxbp8"
+        },
+        {
+          "title": "Celebrating our Faculty's 2025/26 achievements",
+          "url": "https://www.ucl.ac.uk/arts-humanities/news/2026/sep/celebrating-our-facultys-202526-achievements",
+          "date": "2026-09-02",
+          "excerpt": "As we approach the start of a new academic year, 2025/26 saw a plethora of achievements and accolades from our departments in the UCL Faculty of Arts and Humanities.",
+          "image": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/styles/funnelback/public/2026-08/UCL%20Brand%20Photography_Sam%20Robinson_2026_111.jpg.webp?itok=_J6-_NP6"
         }
       ]
     },
@@ -56,7 +56,7 @@
       "label": "TU Darmstadt — HDSM",
       "url": "https://hdsm.hypotheses.org/category/digital_oral_history_lab",
       "fetchOk": true,
-      "lastFetchedAt": "2026-12-07T19:05:53.811Z",
+      "lastFetchedAt": "2026-12-10T22:29:33.034Z",
       "items": [
         {
           "title": "Recording Available: Introduction to Data Sovereignty / Digital Independence in Research",
